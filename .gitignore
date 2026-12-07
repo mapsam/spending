@@ -1,0 +1,23 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+
+# Sensitive financial data
+cache/
+statements/
+output/
+*.pdf
+*.csv
+*.key
+
+# Environment
+.env
+.DS_Store

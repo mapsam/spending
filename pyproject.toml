@@ -1,0 +1,23 @@
+[project]
+name = "spending"
+version = "0.1.0"
+description = "Local financial statement anonymization"
+requires-python = ">=3.13"
+dependencies = [
+    "ollama",
+    "pdfplumber",
+    "pydantic>=2",
+]
+
+[project.scripts]
+spending = "spending.main:main"
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "ruff",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
